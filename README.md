@@ -1,16 +1,40 @@
-# React + Vite
+# Browser-Based Photo & Design Editor
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A fully client-side photo and design editor built with React, Vite, and Tailwind CSS. Edit images in-browser with layers, non-destructive adjustments, crop, rotate/flip, before/after comparison, and export to PNG/JPG/WebP.
 
-Currently, two official plugins are available:
+## Live Demo
+[Watch the Loom demo](https://www.loom.com/share/f7bcc6d03aa042caac8ad4a7f8430f23)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Canvas workspace** — open image, zoom, pan, fit/reset
+- **Crop** — aspect-ratio presets (1:1, 16:9, 4:3, 3:2, Free)
+- **Transforms** — rotate 90°, flip horizontal/vertical
+- **Adjustments** — brightness, contrast, saturation, blur, sepia, grayscale + presets
+- **Before/After slider** — compare edits with original
+- **Layers** — text, shapes, and image layers with drag & resize handles
+- **Layer panel** — reorder, hide, lock, opacity, blend modes
+- **History** — unlimited undo/redo (Ctrl+Z / Ctrl+Y)
+- **Keyboard shortcuts** — V (layers), C (crop), T (text), Del (delete), +/- (zoom), 0 (fit)
+- **Export** — PNG/JPG/WebP with quality and scale options
+- **Persistence** — save/load projects to IndexedDB
+- **Theme** — dark/light mode toggle
 
-## React Compiler
+## Tech Stack
+- React 18
+- Vite
+- Tailwind CSS
+- Lucide React (icons)
+- Canvas 2D API
+- IndexedDB
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
+```bash
+# Clone the repo
+git clone https://github.com/himanshujangid0477/photoeditor.git
+cd photoeditor
 
-## Expanding the Oxlint configuration
+# Install dependencies
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# Start dev server
+npm run dev
